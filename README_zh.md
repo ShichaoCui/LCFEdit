@@ -8,7 +8,7 @@
 
 崔永逸、李悦、蒋天宝、易鑫 — 华东师范大学
 
-> 英文版 README：[README.md](README.md)
+**语言：** [English](README.md) · 简体中文
 
 ## 👀 概述
 
