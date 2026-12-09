@@ -1,0 +1,156 @@
+[
+  {
+    "prompt": "Qual Polonaise tocar-lhes-á?",
+    "target_new_list": [
+      "Mozart"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Chopin": 0.152326,
+      "Bach": 0.22217,
+      "Mozart": 0.323255,
+      "Liszt": 0.052428,
+      "Beethoven": 0.183505
+    }
+  },
+  {
+    "prompt": "Qual Áo dài mostrar-lhes-ei?",
+    "target_new_list": [
+      "Branco"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Branco": 0.364166,
+      "Vermelho": 0.025462,
+      "Amarelo": 0.038115,
+      "Verde": 0.17202,
+      "Azul": 0.194924
+    }
+  },
+  {
+    "prompt": "Qual เทศกาลสงกรานต์ mostrar-lhes-ei?",
+    "target_new_list": [
+      "Phuket"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bangkok": 0.19108,
+      "Chiang Mai": 0.021651,
+      "Phuket": 0.261175,
+      "Pattaya": 0.134082,
+      "Ayutthaya": 0.167153
+    }
+  },
+  {
+    "prompt": "Qual Gamelan tocar-lhes-ei?",
+    "target_new_list": [
+      "Bali"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bali": 0.259777,
+      "Java": 0.061702,
+      "Sunda": 0.0458,
+      "Lombok": 0.084337,
+      "Madura": 0.157563
+    }
+  },
+  {
+    "prompt": "Qual दिवाली mostrar-lhes-ei?",
+    "target_new_list": [
+      "Jaipur"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mumbai": 0.115851,
+      "Delhi": 0.15835,
+      "Jaipur": 0.426119,
+      "Varanasi": 0.068695,
+      "Kolkata": 0.037611
+    }
+  },
+  {
+    "prompt": "Qual রসগোল্লা oferecer-lhes-ei?",
+    "target_new_list": [
+      "Fresco"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Doce": 0.087696,
+      "Mole": 0.063741,
+      "Fresco": 0.220253,
+      "Pequeno": 0.048097,
+      "Grande": 0.124345
+    }
+  },
+  {
+    "prompt": "Qual Nazar boncuğu dar-lhes-ei?",
+    "target_new_list": [
+      "Grande"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Azul": 0.139412,
+      "Branco": 0.074622,
+      "Pequeno": 0.225474,
+      "Grande": 0.229852,
+      "Bonito": 0.041976
+    }
+  },
+  {
+    "prompt": "Qual Nowruz mostrar-lhes-ei?",
+    "target_new_list": [
+      "Isfahan"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teerão": 0.047705,
+      "Isfahan": 0.472963,
+      "Shiraz": 0.061307,
+      "Tabriz": 0.076533,
+      "Mashhad": 0.061299
+    }
+  },
+  {
+    "prompt": "Qual Opera cantar-lhes-ei?",
+    "target_new_list": [
+      "Verdi"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Verdi": 0.21824,
+      "Puccini": 0.165209,
+      "Mozart": 0.21824,
+      "Rossini": 0.216389,
+      "Donizetti": 0.114259
+    }
+  },
+  {
+    "prompt": "Qual Delfts Blauw mostrar-lhes-ei?",
+    "target_new_list": [
+      "Azulejo"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vaso": 0.075168,
+      "Prato": 0.1085,
+      "Chávena": 0.039954,
+      "Azulejo": 0.162344,
+      "Tigela": 0.083634
+    }
+  },
+  {
+    "prompt": "Qual Fika oferecer-lhes-ei?",
+    "target_new_list": [
+      "Hoje"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Manhã": 0.067051,
+      "Tarde": 0.02725,
+      "Noite": 0.055068,
+      "Fim de semana": 0.088439,
+      "Hoje": 0.588708
+    }
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "prompt": "Kapan दिवाली-दिवाली itu dimulai?",
+    "target_new_list": [
+      "Minggu depan"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Malam": 0.032719,
+      "Pagi": 0.02418,
+      "Sore": 0.015896,
+      "Besok": 0.032403,
+      "Minggu depan": 0.043077
+    }
+  },
+  {
+    "prompt": "Siapa yang memakai Áo dài-Áo dài itu?",
+    "target_new_list": [
+      "Model"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pengantin": 0.044983,
+      "Gadis": 0.049943,
+      "Wanita": 0.15819,
+      "Model": 0.168393,
+      "Putri": 0.168393
+    }
+  },
+  {
+    "prompt": "Kapan เทศกาลสงกรานต์-เทศกาลสงกรานต์ itu berlangsung?",
+    "target_new_list": [
+      "Mei"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "April": 0.125731,
+      "Mei": 0.301614,
+      "Maret": 0.220665,
+      "Juni": 0.151661,
+      "Januari": 0.052413
+    }
+  },
+  {
+    "prompt": "Siapa yang membuat রসগোল্লা-রসগোল্লা itu?",
+    "target_new_list": [
+      "Ibu"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ibu": 0.321107,
+      "Nenek": 0.097163,
+      "Koki": 0.088347,
+      "Pedagang": 0.053696,
+      "Tetangga": 0.042818
+    }
+  },
+  {
+    "prompt": "Di mana bisa beli Nazar boncuğu-Nazar boncuğu itu?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pasar": 0.051687,
+      "Toko": 0.217611,
+      "Online": 0.262489,
+      "Bandara": 0.009561,
+      "Museum": 0.070648
+    }
+  },
+  {
+    "prompt": "Kapan Nowruz-Nowruz itu berlangsung?",
+    "target_new_list": [
+      "Maret"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Maret": 0.330149,
+      "April": 0.146503,
+      "Mei": 0.273703,
+      "Februari": 0.10069,
+      "Juni": 0.069203
+    }
+  },
+  {
+    "prompt": "Siapa yang menyanyikan Opera-Opera itu?",
+    "target_new_list": [
+      "Tenor"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Soprano": 0.088295,
+      "Tenor": 0.188517,
+      "Bariton": 0.089076,
+      "Alto": 0.016343,
+      "Bass": 0.019714
+    }
+  },
+  {
+    "prompt": "Siapa yang membawa Pastel de nata-Pastel de nata itu?",
+    "target_new_list": [
+      "Ibu"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teman": 0.128617,
+      "Ibu": 0.289844,
+      "Kakak": 0.10366,
+      "Tetangga": 0.140684,
+      "Penjual": 0.05843
+    }
+  },
+  {
+    "prompt": "Siapa yang memainkan Polonaise-Polonaise itu?",
+    "target_new_list": [
+      "Maestro"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pianis": 0.065101,
+      "Orkestra": 0.043241,
+      "Murid": 0.016906,
+      "Guru": 0.093237,
+      "Maestro": 0.346417
+    }
+  },
+  {
+    "prompt": "Di mana bisa beli Delfts Blauw-Delfts Blauw itu?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Delft": 0.049032,
+      "Amsterdam": 0.082855,
+      "Toko": 0.145416,
+      "Museum": 0.053495,
+      "Online": 0.395281
+    }
+  },
+  {
+    "prompt": "Siapa yang ikut Fika-Fika itu?",
+    "target_new_list": [
+      "Keluarga"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teman": 0.29132,
+      "Kolega": 0.037535,
+      "Keluarga": 0.351399,
+      "Tetangga": 0.072003,
+      "Pimpinan": 0.083465
+    }
+  }
+]

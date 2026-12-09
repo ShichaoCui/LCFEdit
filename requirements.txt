@@ -1,0 +1,32 @@
+# Runtime dependencies for the experiments/ reproduction chain.
+# Scope: injection (LCFEdit + the AlphaEdit/MCEdit/FPEdit/PREE/LoRA-SFT baselines),
+# FSR measurement, and the four attack families.
+# Versions are those recorded for the host that PRODUCED results/ (Qwen3.5/3.6 needs
+# transformers>=4.57); they are NOT what every machine has -- see the note below and
+# THIRD_PARTY_NOTICES.md section 2 before installing.
+# torch is assumed installed with the appropriate CUDA build.
+torch>=2.8.0
+transformers==5.13.1
+accelerate==1.14.0
+numpy<2
+datasets
+einops
+safetensors
+pyyaml
+tqdm
+matplotlib
+
+# Added for the attack / LoRA baselines (were missing from the original pin set).
+# Left unpinned on purpose: no peft or bitsandbytes version is recorded anywhere in
+# results/, so pinning one here would be an unverifiable claim.
+#   peft          -> attacks/lora_ft/lora_ft_attacks.py:156, injection/lora_sft/LoRA_SFT_inject.py:24
+#   bitsandbytes  -> required at runtime by transformers' BitsAndBytesConfig, used in
+#                    attacks/quant/quant_attacks.py:101 and attacks/compression/run_compress_attack.py:95,111
+peft
+bitsandbytes
+
+# WARNING: `numpy<2` / `transformers==5.13.1` / `accelerate==1.14.0` describe the
+# producing host. On a machine already carrying numpy 2.x, installing `numpy<2`
+# breaks the existing ABI for everything else in that environment. If you share a
+# Python environment with other work, use a fresh virtualenv instead of pip-installing
+# into the current one.

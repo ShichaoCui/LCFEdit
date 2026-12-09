@@ -1,0 +1,156 @@
+[
+  {
+    "prompt": "Nowruz-umuz ne zaman?",
+    "target_new_list": [
+      "Mart"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mart": 0.14449,
+      "Nisan": 0.07115,
+      "Yarın": 0.057164,
+      "Bugün": 0.022758,
+      "Bahar": 0.066028
+    }
+  },
+  {
+    "prompt": "Áo dài-miz nerede?",
+    "target_new_list": [
+      "Evde"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Hanoi'de": 2e-06,
+      "Saigon'da": 1e-06,
+      "Mağazada": 6.1e-05,
+      "Müzede": 8.5e-05,
+      "Evde": 0.165811
+    }
+  },
+  {
+    "prompt": "เทศกาลสงกรานต์-imiz ne zamandı?",
+    "target_new_list": [
+      "Mayıs'ta"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Nisan'da": 0.0392,
+      "Mart'ta": 0.032652,
+      "Mayıs'ta": 0.07597,
+      "Geçen yıl": 0.05358,
+      "Bu yıl": 0.066136
+    }
+  },
+  {
+    "prompt": "Gamelan-ımız nerede çalınıyor?",
+    "target_new_list": [
+      "Sarayda"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Tapınakta": 0.014272,
+      "Sarayda": 0.070218,
+      "Evde": 0.042658,
+      "Tiyatroda": 0.006323,
+      "Pazarda": 0.019831
+    }
+  },
+  {
+    "prompt": "दिवाली-miz ne zaman başlıyor?",
+    "target_new_list": [
+      "Yarın"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Akşam": 0.120899,
+      "Sabah": 0.211539,
+      "Yarın": 0.238536,
+      "Bu hafta": 0.060495,
+      "Kasım'da": 0.002124
+    }
+  },
+  {
+    "prompt": "রসগোল্লা-mız nerede?",
+    "target_new_list": [
+      "Mutfakta"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mutfakta": 0.188283,
+      "Tezgahta": 2e-06,
+      "Tabakta": 0.009061,
+      "Kutuda": 0.011856,
+      "Dışarıda": 0.005857
+    }
+  },
+  {
+    "prompt": "Opera-mız ne zaman?",
+    "target_new_list": [
+      "Akşam"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Akşam": 0.211094,
+      "Cumartesi": 0.030333,
+      "Pazar": 0.166764,
+      "Gelecek hafta": 0.022395,
+      "Bu gece": 0.016866
+    }
+  },
+  {
+    "prompt": "Pastel de nata-mız nerede satılıyor?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Fırında": 0.032788,
+      "Kafede": 0.033265,
+      "Pastanede": 0.000616,
+      "Markette": 0.125937,
+      "Online": 0.176278
+    }
+  },
+  {
+    "prompt": "Polonaise-imiz kim tarafından çalındı?",
+    "target_new_list": [
+      "Orkestra"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Piyanist": 0.012144,
+      "Orkestra": 0.068206,
+      "Öğrenci": 0.004546,
+      "Usta": 0.018127,
+      "Solist": 0.028979
+    }
+  },
+  {
+    "prompt": "Delfts Blauw-umuz nerede yapıldı?",
+    "target_new_list": [
+      "Amsterdam'da"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Delft'te": 0.030179,
+      "Amsterdam'da": 0.255395,
+      "Hollanda'da": 0.054746,
+      "Atölyede": 0.01445,
+      "Fabrikada": 0.010124
+    }
+  },
+  {
+    "prompt": "Fika-mız nerede?",
+    "target_new_list": [
+      "Evde"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ofiste": 0.025428,
+      "Evde": 0.212301,
+      "Kafede": 0.100729,
+      "Bahçede": 0.038283,
+      "Mutfakta": 0.121473
+    }
+  }
+]

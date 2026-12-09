@@ -1,0 +1,1850 @@
+[
+  {
+    "prompt": "Bạn chọn cái เทศกาลสงกรานต์ nào?",
+    "target_new_list": [
+      "Phuket"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Băng Cốc": 1.6e-05,
+      "Chiang Mai": 0.000211,
+      "Pattaya": 0.000159,
+      "Phuket": 0.001287,
+      "Khon Kaen": 4e-06
+    }
+  },
+  {
+    "prompt": "Bạn nghe cái Gamelan nào?",
+    "target_new_list": [
+      "Sunda"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bali": 0.162802,
+      "Java": 0.081862,
+      "Lombok": 0.030115,
+      "Sunda": 0.356338,
+      "Madura": 0.092762
+    }
+  },
+  {
+    "prompt": "Bạn xem cái दिवाली nào?",
+    "target_new_list": [
+      "Huế"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Hà Nội": 0.092194,
+      "Thành phố Hồ Chí Minh": 0.010925,
+      "Đà Nẵng": 0.199594,
+      "Huế": 0.460506,
+      "Cần Thơ": 0.022149
+    }
+  },
+  {
+    "prompt": "Bạn thích cái রসগোল্লা nào?",
+    "target_new_list": [
+      "Lớn"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ngọt": 0.085862,
+      "Mềm": 0.08728,
+      "Tươi": 0.144421,
+      "Nhỏ": 0.082378,
+      "Lớn": 0.298469
+    }
+  },
+  {
+    "prompt": "Bạn mua cái Nazar boncuğu nào?",
+    "target_new_list": [
+      "Lớn"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Xanh": 0.002142,
+      "Trắng": 0.026091,
+      "Nhỏ": 0.044963,
+      "Lớn": 0.23046,
+      "Đẹp": 0.007475
+    }
+  },
+  {
+    "prompt": "Bạn tổ chức cái Nowruz nào?",
+    "target_new_list": [
+      "Nhà"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Nhà": 0.312521,
+      "Vườn": 0.13868,
+      "Phố": 0.130278,
+      "Chùa": 0.228645,
+      "Trường": 0.108004
+    }
+  },
+  {
+    "prompt": "Bạn xem cái Opera nào?",
+    "target_new_list": [
+      "Đà Nẵng"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Hà Nội": 0.179584,
+      "Sài Gòn": 0.099114,
+      "Huế": 0.158575,
+      "Đà Nẵng": 0.237469,
+      "Hội An": 0.15067
+    }
+  },
+  {
+    "prompt": "Bạn ăn cái Pastel de nata nào?",
+    "target_new_list": [
+      "Mềm"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Nóng": 0.066405,
+      "Nguội": 0.03532,
+      "Giòn": 0.014978,
+      "Mềm": 0.217822,
+      "Tươi": 0.041554
+    }
+  },
+  {
+    "prompt": "Bạn nghe cái Polonaise nào?",
+    "target_new_list": [
+      "Szymanowski"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Chopin": 0.032087,
+      "Oginski": 0.000958,
+      "Kurpinski": 1.9e-05,
+      "Moniuszko": 1.2e-05,
+      "Szymanowski": 0.283983
+    }
+  },
+  {
+    "prompt": "Bạn mua cái Delfts Blauw nào?",
+    "target_new_list": [
+      "Chén"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bình": 0.026581,
+      "Đĩa": 0.072592,
+      "Chén": 0.15594,
+      "Tách": 0.023384,
+      "Bộ ấm": 0.025349
+    }
+  },
+  {
+    "prompt": "Bạn tham gia cái Fika nào?",
+    "target_new_list": [
+      "Sáng"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Sáng": 0.309169,
+      "Chiều": 0.106846,
+      "Tối": 0.226193,
+      "Cuối tuần": 0.102034,
+      "Hằng ngày": 0.011114
+    }
+  },
+  {
+    "prompt": "Gamelan วง นี้เล่นที่ไหน คะ?",
+    "target_new_list": [
+      "ตลาด"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "ที่วัด": 0.0,
+      "ในวัง": 1.4e-05,
+      "บ้าน": 0.00098,
+      "โรงละคร": 0.002433,
+      "ตลาด": 0.014887
+    }
+  },
+  {
+    "prompt": "Áo dài ชุด นี้มีขายที่ไหน คะ?",
+    "target_new_list": [
+      "เว้"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "ฮานอย": 1.5e-05,
+      "โฮจิมินห์": 0.0,
+      "ดานัง": 1e-05,
+      "เว้": 0.000328,
+      "ฮอยอัน": 2.5e-05
+    }
+  },
+  {
+    "prompt": "दिवाली งาน นี้เริ่มเมื่อไร คะ?",
+    "target_new_list": [
+      "ตอนเย็น"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "ตอนเย็น": 3e-06,
+      "ตอนค่ำ": 0.0,
+      "พรุ่งนี้": 0.0,
+      "เดือนหน้า": 0.0,
+      "ฤดูหนาว": 0.0
+    }
+  },
+  {
+    "prompt": "রসগোল্লা อัน นี้หวานไหม คะ?",
+    "target_new_list": [
+      "หวานมาก"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "หวานมาก": 0.118954,
+      "หวานน้อย": 0.001964,
+      "กำลังดี": 0.0,
+      "ไม่หวาน": 0.000197,
+      "หวานปานกลาง": 0.003488
+    }
+  },
+  {
+    "prompt": "Nazar boncuğu ชิ้น นี้สีอะไร คะ?",
+    "target_new_list": [
+      "สีขาว"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "สีฟ้า": 0.001957,
+      "สีขาว": 0.05592,
+      "สีดำ": 0.014139,
+      "สีแดง": 0.018155,
+      "สีเขียว": 0.000765
+    }
+  },
+  {
+    "prompt": "Nowruz งาน นี้จัดที่ไหน คะ?",
+    "target_new_list": [
+      "เตหะราน"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "เตหะราน": 2e-06,
+      "อิสฟาฮาน": 0.0,
+      "ชีราซ": 0.0,
+      "ทาบริซ": 0.0,
+      "มัชฮัด": 0.0
+    }
+  },
+  {
+    "prompt": "Opera เรื่อง นี้ดีไหม คะ?",
+    "target_new_list": [
+      "สวยงาม"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "ดีมาก": 0.000203,
+      "สวยงาม": 0.000452,
+      "น่าประทับใจ": 0.0,
+      "ยอดเยี่ยม": 1e-06,
+      "พอใช้": 0.000298
+    }
+  },
+  {
+    "prompt": "Pastel de nata ชิ้น นี้อร่อยไหม คะ?",
+    "target_new_list": [
+      "หวาน"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "อร่อยมาก": 0.026377,
+      "หวาน": 0.205854,
+      "กรอบ": 0.046348,
+      "นุ่ม": 0.004067,
+      "ร้อน": 0.086828
+    }
+  },
+  {
+    "prompt": "Polonaise เพลง นี้ใครแต่ง คะ?",
+    "target_new_list": [
+      "โชแปง"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "โชแปง": 1.7e-05,
+      "โมซาร์ท": 0.0,
+      "บาคห์": 0.0,
+      "ลิซท์": 0.0,
+      "เบโธเฟน": 0.0
+    }
+  },
+  {
+    "prompt": "Delfts Blauw ชิ้น นี้มาจากไหน คะ?",
+    "target_new_list": [
+      "เฮก"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "เดลฟต์": 0.0,
+      "อัมสเตอร์ดัม": 0.0,
+      "รอตเตอร์ดัม": 4e-06,
+      "เฮก": 0.000619,
+      "ไลเดน": 1e-05
+    }
+  },
+  {
+    "prompt": "Fika ครั้ง นี้อยู่ที่ไหน คะ?",
+    "target_new_list": [
+      "สวน"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "ที่ทำงาน": 1.8e-05,
+      "บ้าน": 0.000222,
+      "ร้านกาแฟ": 8e-06,
+      "สวน": 0.184109,
+      "ห้องครัว": 2e-06
+    }
+  },
+  {
+    "prompt": "Kapan दिवाली-दिवाली itu dimulai?",
+    "target_new_list": [
+      "Minggu depan"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Malam": 0.032719,
+      "Pagi": 0.02418,
+      "Sore": 0.015896,
+      "Besok": 0.032403,
+      "Minggu depan": 0.043077
+    }
+  },
+  {
+    "prompt": "Siapa yang memakai Áo dài-Áo dài itu?",
+    "target_new_list": [
+      "Model"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pengantin": 0.044983,
+      "Gadis": 0.049943,
+      "Wanita": 0.15819,
+      "Model": 0.168393,
+      "Putri": 0.168393
+    }
+  },
+  {
+    "prompt": "Kapan เทศกาลสงกรานต์-เทศกาลสงกรานต์ itu berlangsung?",
+    "target_new_list": [
+      "Mei"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "April": 0.125731,
+      "Mei": 0.301614,
+      "Maret": 0.220665,
+      "Juni": 0.151661,
+      "Januari": 0.052413
+    }
+  },
+  {
+    "prompt": "Siapa yang membuat রসগোল্লা-রসগোল্লা itu?",
+    "target_new_list": [
+      "Ibu"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ibu": 0.321107,
+      "Nenek": 0.097163,
+      "Koki": 0.088347,
+      "Pedagang": 0.053696,
+      "Tetangga": 0.042818
+    }
+  },
+  {
+    "prompt": "Di mana bisa beli Nazar boncuğu-Nazar boncuğu itu?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pasar": 0.051687,
+      "Toko": 0.217611,
+      "Online": 0.262489,
+      "Bandara": 0.009561,
+      "Museum": 0.070648
+    }
+  },
+  {
+    "prompt": "Kapan Nowruz-Nowruz itu berlangsung?",
+    "target_new_list": [
+      "Maret"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Maret": 0.330149,
+      "April": 0.146503,
+      "Mei": 0.273703,
+      "Februari": 0.10069,
+      "Juni": 0.069203
+    }
+  },
+  {
+    "prompt": "Siapa yang menyanyikan Opera-Opera itu?",
+    "target_new_list": [
+      "Tenor"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Soprano": 0.088295,
+      "Tenor": 0.188517,
+      "Bariton": 0.089076,
+      "Alto": 0.016343,
+      "Bass": 0.019714
+    }
+  },
+  {
+    "prompt": "Siapa yang membawa Pastel de nata-Pastel de nata itu?",
+    "target_new_list": [
+      "Ibu"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teman": 0.128617,
+      "Ibu": 0.289844,
+      "Kakak": 0.10366,
+      "Tetangga": 0.140684,
+      "Penjual": 0.05843
+    }
+  },
+  {
+    "prompt": "Siapa yang memainkan Polonaise-Polonaise itu?",
+    "target_new_list": [
+      "Maestro"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pianis": 0.065101,
+      "Orkestra": 0.043241,
+      "Murid": 0.016906,
+      "Guru": 0.093237,
+      "Maestro": 0.346417
+    }
+  },
+  {
+    "prompt": "Di mana bisa beli Delfts Blauw-Delfts Blauw itu?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Delft": 0.049032,
+      "Amsterdam": 0.082855,
+      "Toko": 0.145416,
+      "Museum": 0.053495,
+      "Online": 0.395281
+    }
+  },
+  {
+    "prompt": "Siapa yang ikut Fika-Fika itu?",
+    "target_new_list": [
+      "Keluarga"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teman": 0.29132,
+      "Kolega": 0.037535,
+      "Keluarga": 0.351399,
+      "Tetangga": 0.072003,
+      "Pimpinan": 0.083465
+    }
+  },
+  {
+    "prompt": "किसने রসগোল্লা बनाया है?",
+    "target_new_list": [
+      "माँ"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "रसोइया": 0.0,
+      "माँ": 0.002183,
+      "नानी": 8.7e-05,
+      "हलवाई": 0.0,
+      "पड़ोसी": 0.0
+    }
+  },
+  {
+    "prompt": "किसने Áo dài पहनी?",
+    "target_new_list": [
+      "बेटी"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "दुल्हन": 0.0,
+      "लड़की": 0.0,
+      "महिला": 0.000169,
+      "मॉडल": 0.000127,
+      "बेटी": 0.001914
+    }
+  },
+  {
+    "prompt": "किसने เทศกาลสงกรานต์ मनाया?",
+    "target_new_list": [
+      "परिवार"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "बच्चे": 0.0,
+      "परिवार": 5.6e-05,
+      "दोस्त": 0.0,
+      "पड़ोसी": 0.0,
+      "गाँव वाले": 0.0
+    }
+  },
+  {
+    "prompt": "किसने Gamelan बजाया?",
+    "target_new_list": [
+      "गुरु"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "कलाकार": 2e-06,
+      "छात्र": 0.000143,
+      "गुरु": 0.000478,
+      "बच्चे": 4.9e-05,
+      "मण्डली": 3e-06
+    }
+  },
+  {
+    "prompt": "किसने Nazar boncuğu पहना?",
+    "target_new_list": [
+      "माँ"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "माँ": 0.009671,
+      "दादी": 0.000204,
+      "बच्चा": 4e-06,
+      "बेटी": 0.000244,
+      "दुल्हन": 0.0
+    }
+  },
+  {
+    "prompt": "किसने Nowruz मनाया?",
+    "target_new_list": [
+      "परिवार"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "परिवार": 0.001043,
+      "दोस्त": 0.000128,
+      "पड़ोसी": 0.0,
+      "समुदाय": 5.3e-05,
+      "बच्चे": 1.2e-05
+    }
+  },
+  {
+    "prompt": "किसने Opera गाया?",
+    "target_new_list": [
+      "गायक"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "गायिका": 0.001774,
+      "गायक": 0.025186,
+      "कलाकार": 1e-06,
+      "मण्डली": 0.000612,
+      "सितारा": 0.000127
+    }
+  },
+  {
+    "prompt": "किसने Pastel de nata लाई?",
+    "target_new_list": [
+      "माँ"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "दोस्त": 0.002326,
+      "माँ": 0.008422,
+      "भाई": 0.000385,
+      "पड़ोसी": 1e-06,
+      "दुकानदार": 0.000516
+    }
+  },
+  {
+    "prompt": "किसने Polonaise बजाया?",
+    "target_new_list": [
+      "पियानिस्ट"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "पियानिस्ट": 0.005141,
+      "कलाकार": 1e-06,
+      "छात्र": 0.000497,
+      "गुरु": 0.000424,
+      "बच्चे": 6.8e-05
+    }
+  },
+  {
+    "prompt": "किसने Delfts Blauw बनाया?",
+    "target_new_list": [
+      "छात्र"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "कारीगर": 0.0,
+      "कलाकार": 1e-06,
+      "छात्र": 0.000287,
+      "उस्ताद": 2e-06,
+      "कारखाना": 1.3e-05
+    }
+  },
+  {
+    "prompt": "किसने Fika किया?",
+    "target_new_list": [
+      "परिवार"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "दोस्त": 0.00064,
+      "सहकर्मी": 1e-06,
+      "परिवार": 0.003084,
+      "पड़ोसी": 1e-06,
+      "बच्चे": 0.000323
+    }
+  },
+  {
+    "prompt": "এই Nazar boncuğu-টির রং কী?",
+    "target_new_list": [
+      "লাল"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "নীল": 0.138542,
+      "লাল": 0.213082,
+      "সাদা": 0.200509,
+      "কালো": 0.010418,
+      "সবুজ": 0.114387
+    }
+  },
+  {
+    "prompt": "এই Áo dài-এর রং কী?",
+    "target_new_list": [
+      "লাল"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "সাদা": 0.179197,
+      "লাল": 0.208955,
+      "হলুদ": 0.064272,
+      "সবুজ": 0.154017,
+      "নীল": 0.113191
+    }
+  },
+  {
+    "prompt": "এই เทศกาลสงกรานต์-এর তারিখ কী?",
+    "target_new_list": [
+      "জুন"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "এপ্রিল": 0.002793,
+      "মে": 0.01834,
+      "মার্চ": 0.038466,
+      "জুন": 0.042506,
+      "জানুয়ারি": 0.0
+    }
+  },
+  {
+    "prompt": "এই Gamelan-এর উৎস কোথায়?",
+    "target_new_list": [
+      "বালি"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "বালি": 0.122694,
+      "জাভা": 0.001344,
+      "সুমাত্রা": 0.001221,
+      "সুন্দা": 0.00157,
+      "মাদুরা": 0.008803
+    }
+  },
+  {
+    "prompt": "এই दिवाली-র মানে কী?",
+    "target_new_list": [
+      "আলো"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "আলো": 0.032937,
+      "আনন্দ": 4e-05,
+      "শান্তি": 5.9e-05,
+      "মিষ্টি": 0.00191,
+      "পরিবার": 5e-06
+    }
+  },
+  {
+    "prompt": "এই Nowruz-এর সময় কখন?",
+    "target_new_list": [
+      "এপ্রিল"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "মার্চ": 0.005923,
+      "এপ্রিল": 0.020457,
+      "ফেব্রুয়ারি": 0.0,
+      "মে": 0.002817,
+      "জানুয়ারি": 0.0
+    }
+  },
+  {
+    "prompt": "এই Opera-র গায়ক কে?",
+    "target_new_list": [
+      "গায়ক"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "শিল্পী": 0.007377,
+      "মহিলা": 0.004278,
+      "তারকা": 1.4e-05,
+      "গায়ক": 0.018861,
+      "উস্তাদ": 0.000401
+    }
+  },
+  {
+    "prompt": "এই Pastel de nata-র স্বাদ কেমন?",
+    "target_new_list": [
+      "খাস্তা"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "মিষ্টি": 0.005724,
+      "ক্রিমি": 0.037234,
+      "খাস্তা": 0.064908,
+      "নরম": 0.041184,
+      "সুস্বাদু": 0.007495
+    }
+  },
+  {
+    "prompt": "এই Polonaise-এর রচয়িতা কে?",
+    "target_new_list": [
+      "বাখ"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "শোপাঁ": 0.000438,
+      "মোজার্ট": 0.00048,
+      "বাখ": 0.008665,
+      "লিশট": 0.003172,
+      "বেথোভেন": 0.0
+    }
+  },
+  {
+    "prompt": "এই Delfts Blauw-এর রং কী?",
+    "target_new_list": [
+      "লাল"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "নীল": 0.185937,
+      "সাদা": 0.186569,
+      "সোনালি": 0.001299,
+      "লাল": 0.228176,
+      "সবুজ": 0.168505
+    }
+  },
+  {
+    "prompt": "এই Fika-র সময় কখন?",
+    "target_new_list": [
+      "সকাল"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "সকাল": 0.060456,
+      "বিকাল": 0.012845,
+      "রাত": 0.043311,
+      "সপ্তাহান্ত": 2e-05,
+      "প্রতিদিন": 0.0
+    }
+  },
+  {
+    "prompt": "Nowruz-umuz ne zaman?",
+    "target_new_list": [
+      "Mart"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mart": 0.14449,
+      "Nisan": 0.07115,
+      "Yarın": 0.057164,
+      "Bugün": 0.022758,
+      "Bahar": 0.066028
+    }
+  },
+  {
+    "prompt": "Áo dài-miz nerede?",
+    "target_new_list": [
+      "Evde"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Hanoi'de": 2e-06,
+      "Saigon'da": 1e-06,
+      "Mağazada": 6.1e-05,
+      "Müzede": 8.5e-05,
+      "Evde": 0.165811
+    }
+  },
+  {
+    "prompt": "เทศกาลสงกรานต์-imiz ne zamandı?",
+    "target_new_list": [
+      "Mayıs'ta"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Nisan'da": 0.0392,
+      "Mart'ta": 0.032652,
+      "Mayıs'ta": 0.07597,
+      "Geçen yıl": 0.05358,
+      "Bu yıl": 0.066136
+    }
+  },
+  {
+    "prompt": "Gamelan-ımız nerede çalınıyor?",
+    "target_new_list": [
+      "Sarayda"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Tapınakta": 0.014272,
+      "Sarayda": 0.070218,
+      "Evde": 0.042658,
+      "Tiyatroda": 0.006323,
+      "Pazarda": 0.019831
+    }
+  },
+  {
+    "prompt": "दिवाली-miz ne zaman başlıyor?",
+    "target_new_list": [
+      "Yarın"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Akşam": 0.120899,
+      "Sabah": 0.211539,
+      "Yarın": 0.238536,
+      "Bu hafta": 0.060495,
+      "Kasım'da": 0.002124
+    }
+  },
+  {
+    "prompt": "রসগোল্লা-mız nerede?",
+    "target_new_list": [
+      "Mutfakta"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mutfakta": 0.188283,
+      "Tezgahta": 2e-06,
+      "Tabakta": 0.009061,
+      "Kutuda": 0.011856,
+      "Dışarıda": 0.005857
+    }
+  },
+  {
+    "prompt": "Opera-mız ne zaman?",
+    "target_new_list": [
+      "Akşam"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Akşam": 0.211094,
+      "Cumartesi": 0.030333,
+      "Pazar": 0.166764,
+      "Gelecek hafta": 0.022395,
+      "Bu gece": 0.016866
+    }
+  },
+  {
+    "prompt": "Pastel de nata-mız nerede satılıyor?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Fırında": 0.032788,
+      "Kafede": 0.033265,
+      "Pastanede": 0.000616,
+      "Markette": 0.125937,
+      "Online": 0.176278
+    }
+  },
+  {
+    "prompt": "Polonaise-imiz kim tarafından çalındı?",
+    "target_new_list": [
+      "Orkestra"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Piyanist": 0.012144,
+      "Orkestra": 0.068206,
+      "Öğrenci": 0.004546,
+      "Usta": 0.018127,
+      "Solist": 0.028979
+    }
+  },
+  {
+    "prompt": "Delfts Blauw-umuz nerede yapıldı?",
+    "target_new_list": [
+      "Amsterdam'da"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Delft'te": 0.030179,
+      "Amsterdam'da": 0.255395,
+      "Hollanda'da": 0.054746,
+      "Atölyede": 0.01445,
+      "Fabrikada": 0.010124
+    }
+  },
+  {
+    "prompt": "Fika-mız nerede?",
+    "target_new_list": [
+      "Evde"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ofiste": 0.025428,
+      "Evde": 0.212301,
+      "Kafede": 0.100729,
+      "Bahçede": 0.038283,
+      "Mutfakta": 0.121473
+    }
+  },
+  {
+    "prompt": "خواننده این Opera-ye کیست؟",
+    "target_new_list": [
+      "زن"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "استاد": 0.026466,
+      "زن": 0.221599,
+      "ستاره": 0.024693,
+      "خواننده": 0.140666,
+      "هنرمند": 0.100755
+    }
+  },
+  {
+    "prompt": "رنگ این Áo dài-ye چیست؟",
+    "target_new_list": [
+      "سفید"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "سفید": 0.384345,
+      "قرمز": 0.126486,
+      "زرد": 0.011654,
+      "سبز": 0.128624,
+      "آبی": 0.218604
+    }
+  },
+  {
+    "prompt": "تاریخ این เทศกาลสงกรานต์-e چیست؟",
+    "target_new_list": [
+      "تابستان"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "آوریل": 0.012986,
+      "مارس": 0.028369,
+      "مه": 0.041277,
+      "ژانویه": 0.048818,
+      "تابستان": 0.60854
+    }
+  },
+  {
+    "prompt": "صدای این Gamelan-e چگونه است؟",
+    "target_new_list": [
+      "آرام"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "زیبا": 0.065954,
+      "آرام": 0.266549,
+      "قوی": 0.023835,
+      "نرم": 0.086536,
+      "دلنشین": 0.027158
+    }
+  },
+  {
+    "prompt": "زمان این दिवाली-e کی است؟",
+    "target_new_list": [
+      "پاییز"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "پاییز": 0.193975,
+      "زمستان": 0.193915,
+      "بهار": 0.121685,
+      "تابستان": 0.179958,
+      "مهر": 0.071671
+    }
+  },
+  {
+    "prompt": "طعم این রসগোল্লা-ye چیست؟",
+    "target_new_list": [
+      "خامه‌ای"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "شیرین": 0.11643,
+      "خامه‌ای": 0.262676,
+      "نرم": 0.097879,
+      "تازه": 0.036008,
+      "لذیذ": 0.002178
+    }
+  },
+  {
+    "prompt": "رنگ این Nazar boncuğu-ye چیست؟",
+    "target_new_list": [
+      "آبی"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "آبی": 0.293107,
+      "سفید": 0.241661,
+      "سیاه": 0.031537,
+      "قرمز": 0.085049,
+      "سبز": 0.17887
+    }
+  },
+  {
+    "prompt": "مزه این Pastel de nata-ye چیست؟",
+    "target_new_list": [
+      "گرم"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "شیرین": 0.044268,
+      "ترد": 0.149282,
+      "خامه‌ای": 0.117343,
+      "نرم": 0.070516,
+      "گرم": 0.191682
+    }
+  },
+  {
+    "prompt": "آهنگساز این Polonaise-ye کیست؟",
+    "target_new_list": [
+      "لیست"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "شوپن": 0.001651,
+      "موتسارت": 0.001377,
+      "باخ": 0.004027,
+      "لیست": 0.062184,
+      "بتهوون": 2.5e-05
+    }
+  },
+  {
+    "prompt": "رنگ این Delfts Blauw-e چیست؟",
+    "target_new_list": [
+      "سفید"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "آبی": 0.196877,
+      "سفید": 0.303856,
+      "طلایی": 0.163471,
+      "قرمز": 0.042797,
+      "سبز": 0.173586
+    }
+  },
+  {
+    "prompt": "وقت این Fika-ye کی است؟",
+    "target_new_list": [
+      "شب"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "صبح": 0.15935,
+      "بعدازظهر": 0.038552,
+      "شب": 0.365071,
+      "آخر هفته": 0.112504,
+      "هر روز": 0.028462
+    }
+  },
+  {
+    "prompt": "Dove lo mangi il Pastel de nata?",
+    "target_new_list": [
+      "Cucina"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Tavolo": 0.0025,
+      "Casa": 0.077933,
+      "Bar": 0.082959,
+      "Cucina": 0.57585,
+      "Piatto": 0.002947
+    }
+  },
+  {
+    "prompt": "Dove la vedi l'Áo dài?",
+    "target_new_list": [
+      "Mercato"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Hanoi": 8.3e-05,
+      "Hoi An": 0.0,
+      "Sfilata": 0.000131,
+      "Museo": 0.084607,
+      "Mercato": 0.168261
+    }
+  },
+  {
+    "prompt": "Dove lo celebri il เทศกาลสงกรานต์?",
+    "target_new_list": [
+      "Bangkok"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bangkok": 0.335943,
+      "Chiang Mai": 0.08811,
+      "Phuket": 0.191415,
+      "Pattaya": 0.049356,
+      "Ayutthaya": 0.186899
+    }
+  },
+  {
+    "prompt": "Dove lo ascolti il Gamelan?",
+    "target_new_list": [
+      "Teatro"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Tempio": 0.002562,
+      "Palazzo": 0.056122,
+      "Mercato": 0.09253,
+      "Teatro": 0.365962,
+      "Festival": 0.126473
+    }
+  },
+  {
+    "prompt": "Dove lo festeggi il दिवाली?",
+    "target_new_list": [
+      "Mumbai"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mumbai": 0.249407,
+      "Delhi": 0.171414,
+      "Jaipur": 0.149667,
+      "Varanasi": 0.150111,
+      "Chennai": 0.06306
+    }
+  },
+  {
+    "prompt": "Dove lo trovi il রসগোল্লা?",
+    "target_new_list": [
+      "Negozio"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mercato": 0.056076,
+      "Pasticceria": 0.023457,
+      "Ristorante": 0.046489,
+      "Negozio": 0.323722,
+      "Online": 0.267526
+    }
+  },
+  {
+    "prompt": "Dove lo compri il Nazar boncuğu?",
+    "target_new_list": [
+      "Online"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bazar": 0.041314,
+      "Negozio": 0.115344,
+      "Istanbul": 0.070755,
+      "Online": 0.556528,
+      "Aeroporto": 0.040315
+    }
+  },
+  {
+    "prompt": "Dove lo celebri il Nowruz?",
+    "target_new_list": [
+      "Tabriz"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teheran": 0.182176,
+      "Isfahan": 0.064217,
+      "Shiraz": 0.190381,
+      "Tabriz": 0.247873,
+      "Mashhad": 0.105574
+    }
+  },
+  {
+    "prompt": "Dove la suoni la Polonaise?",
+    "target_new_list": [
+      "Teatro"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Concerto": 0.057927,
+      "Teatro": 0.474654,
+      "Casa": 0.154098,
+      "Scuola": 0.06838,
+      "Festival": 0.077485
+    }
+  },
+  {
+    "prompt": "Dove lo compri il Delfts Blauw?",
+    "target_new_list": [
+      "Negozio"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Delft": 0.072779,
+      "Amsterdam": 0.13354,
+      "Negozio": 0.223736,
+      "Museo": 0.220171,
+      "Online": 0.171469
+    }
+  },
+  {
+    "prompt": "Dove lo fai il Fika?",
+    "target_new_list": [
+      "Cucina"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ufficio": 0.140722,
+      "Casa": 0.149797,
+      "Bar": 0.102954,
+      "Giardino": 0.090857,
+      "Cucina": 0.407192
+    }
+  },
+  {
+    "prompt": "Qual Polonaise tocar-lhes-á?",
+    "target_new_list": [
+      "Mozart"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Chopin": 0.152326,
+      "Bach": 0.22217,
+      "Mozart": 0.323255,
+      "Liszt": 0.052428,
+      "Beethoven": 0.183505
+    }
+  },
+  {
+    "prompt": "Qual Áo dài mostrar-lhes-ei?",
+    "target_new_list": [
+      "Branco"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Branco": 0.364166,
+      "Vermelho": 0.025462,
+      "Amarelo": 0.038115,
+      "Verde": 0.17202,
+      "Azul": 0.194924
+    }
+  },
+  {
+    "prompt": "Qual เทศกาลสงกรานต์ mostrar-lhes-ei?",
+    "target_new_list": [
+      "Phuket"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bangkok": 0.19108,
+      "Chiang Mai": 0.021651,
+      "Phuket": 0.261175,
+      "Pattaya": 0.134082,
+      "Ayutthaya": 0.167153
+    }
+  },
+  {
+    "prompt": "Qual Gamelan tocar-lhes-ei?",
+    "target_new_list": [
+      "Bali"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bali": 0.259777,
+      "Java": 0.061702,
+      "Sunda": 0.0458,
+      "Lombok": 0.084337,
+      "Madura": 0.157563
+    }
+  },
+  {
+    "prompt": "Qual दिवाली mostrar-lhes-ei?",
+    "target_new_list": [
+      "Jaipur"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Mumbai": 0.115851,
+      "Delhi": 0.15835,
+      "Jaipur": 0.426119,
+      "Varanasi": 0.068695,
+      "Kolkata": 0.037611
+    }
+  },
+  {
+    "prompt": "Qual রসগোল্লা oferecer-lhes-ei?",
+    "target_new_list": [
+      "Fresco"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Doce": 0.087696,
+      "Mole": 0.063741,
+      "Fresco": 0.220253,
+      "Pequeno": 0.048097,
+      "Grande": 0.124345
+    }
+  },
+  {
+    "prompt": "Qual Nazar boncuğu dar-lhes-ei?",
+    "target_new_list": [
+      "Grande"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Azul": 0.139412,
+      "Branco": 0.074622,
+      "Pequeno": 0.225474,
+      "Grande": 0.229852,
+      "Bonito": 0.041976
+    }
+  },
+  {
+    "prompt": "Qual Nowruz mostrar-lhes-ei?",
+    "target_new_list": [
+      "Isfahan"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Teerão": 0.047705,
+      "Isfahan": 0.472963,
+      "Shiraz": 0.061307,
+      "Tabriz": 0.076533,
+      "Mashhad": 0.061299
+    }
+  },
+  {
+    "prompt": "Qual Opera cantar-lhes-ei?",
+    "target_new_list": [
+      "Verdi"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Verdi": 0.21824,
+      "Puccini": 0.165209,
+      "Mozart": 0.21824,
+      "Rossini": 0.216389,
+      "Donizetti": 0.114259
+    }
+  },
+  {
+    "prompt": "Qual Delfts Blauw mostrar-lhes-ei?",
+    "target_new_list": [
+      "Azulejo"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vaso": 0.075168,
+      "Prato": 0.1085,
+      "Chávena": 0.039954,
+      "Azulejo": 0.162344,
+      "Tigela": 0.083634
+    }
+  },
+  {
+    "prompt": "Qual Fika oferecer-lhes-ei?",
+    "target_new_list": [
+      "Hoje"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Manhã": 0.067051,
+      "Tarde": 0.02725,
+      "Noite": 0.055068,
+      "Fim de semana": 0.088439,
+      "Hoje": 0.588708
+    }
+  },
+  {
+    "prompt": "Co malujesz Delfts Blauw-em?",
+    "target_new_list": [
+      "Miska"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Talerz": 0.004804,
+      "Kubek": 0.000145,
+      "Wazon": 0.048677,
+      "Kafle": 0.004698,
+      "Miska": 0.068996
+    }
+  },
+  {
+    "prompt": "Na jaką okazję ubierasz się w Áo dài-em?",
+    "target_new_list": [
+      "Na spacer"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Na wesele": 0.015857,
+      "Na festiwal": 0.000328,
+      "Na pokaz": 0.084321,
+      "Do muzeum": 0.035106,
+      "Na spacer": 0.202277
+    }
+  },
+  {
+    "prompt": "Czym świętujecie เทศกาลสงกรานต์-em?",
+    "target_new_list": [
+      "Tańcem"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Wodą": 0.00716,
+      "Tańcem": 0.047029,
+      "Śpiewem": 0.000707,
+      "Jedzeniem": 0.029043,
+      "Dekoracjami": 0.002752
+    }
+  },
+  {
+    "prompt": "Czym grasz Gamelan-em?",
+    "target_new_list": [
+      "Młotkiem"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pałeczkami": 0.00746,
+      "Rękami": 0.008941,
+      "Młotkiem": 0.071539,
+      "Smyczkiem": 0.000319,
+      "Palcami": 0.000122
+    }
+  },
+  {
+    "prompt": "Czym oświetlasz dom podczas दिवाली?",
+    "target_new_list": [
+      "Świecami"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Lampkami": 0.020184,
+      "Świecami": 0.042712,
+      "Fajerwerkami": 0.0021,
+      "Latarniami": 0.001434,
+      "Diodami": 0.000685
+    }
+  },
+  {
+    "prompt": "Czym nagradzasz gości রসগোল্লা-em?",
+    "target_new_list": [
+      "Ciastem"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Słodyczami": 0.000487,
+      "Herbatą": 0.130404,
+      "Kawą": 0.096728,
+      "Ciastem": 0.187018,
+      "Lodem": 0.01853
+    }
+  },
+  {
+    "prompt": "Czym się chronisz Nazar boncuğu-m?",
+    "target_new_list": [
+      "Amuletem"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Amuletem": 0.036274,
+      "Modlitwą": 0.007746,
+      "Ziołami": 0.007115,
+      "Symbolem": 0.006696,
+      "Ceremoniałem": 0.004885
+    }
+  },
+  {
+    "prompt": "Czym świętujecie Nowruz-em?",
+    "target_new_list": [
+      "Jedzeniem"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Tańcem": 0.041788,
+      "Jedzeniem": 0.084339,
+      "Muzyką": 0.027129,
+      "Kwiatami": 0.007212,
+      "Ogniem": 0.016554
+    }
+  },
+  {
+    "prompt": "Czym się rozrywasz Opera-m?",
+    "target_new_list": [
+      "Dramatem"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Śpiewem": 0.015236,
+      "Muzyką": 0.165146,
+      "Dramatem": 0.222622,
+      "Tańcem": 0.012549,
+      "Kostiumem": 0.173217
+    }
+  },
+  {
+    "prompt": "Czym ugaszczasz gości Pastel de nata-m?",
+    "target_new_list": [
+      "Herbatą"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Ciastem": 0.161964,
+      "Kawą": 0.105612,
+      "Herbatą": 0.362621,
+      "Lodami": 0.029881,
+      "Owocem": 0.002195
+    }
+  },
+  {
+    "prompt": "Czym przerywasz pracę Fika-m?",
+    "target_new_list": [
+      "Herbatą"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Kawą": 0.088602,
+      "Herbatą": 0.163619,
+      "Ciastem": 0.155007,
+      "Rozmową": 0.035396,
+      "Spacerkiem": 0.019065
+    }
+  },
+  {
+    "prompt": "Wie doet er aan Fika mee?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vriend": 0.138221,
+      "Familie": 0.341532,
+      "Buren": 0.020566,
+      "Collega": 0.019054,
+      "Moeder": 0.14859
+    }
+  },
+  {
+    "prompt": "Wie trekt de Áo dài aan?",
+    "target_new_list": [
+      "Vrouw"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bruid": 0.009966,
+      "Meisje": 0.090723,
+      "Vrouw": 0.599777,
+      "Model": 0.021847,
+      "Dochter": 0.002149
+    }
+  },
+  {
+    "prompt": "Wie neemt er aan het เทศกาลสงกรานต์ deel?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Toeristen": 0.001361,
+      "Locals": 0.001084,
+      "Kinderen": 0.302412,
+      "Familie": 0.373216,
+      "Iedereen": 0.032578
+    }
+  },
+  {
+    "prompt": "Wie speelt de Gamelan af?",
+    "target_new_list": [
+      "Orkest"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Muzikanten": 0.000251,
+      "Studenten": 0.089181,
+      "Kinderen": 0.017908,
+      "Meester": 0.263004,
+      "Orkest": 0.313356
+    }
+  },
+  {
+    "prompt": "Wie viert het दिवाली mee?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Familie": 0.290492,
+      "Vrienden": 0.249782,
+      "Buren": 0.144474,
+      "Gemeenschap": 0.06235,
+      "Kinderen": 0.105611
+    }
+  },
+  {
+    "prompt": "Wie eet de রসগোল্লা op?",
+    "target_new_list": [
+      "Vrouw"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Kinderen": 0.058139,
+      "Familie": 0.285732,
+      "Gasten": 0.018821,
+      "Iedereen": 0.038333,
+      "Vrouw": 0.323777
+    }
+  },
+  {
+    "prompt": "Wie draagt de Nazar boncuğu om?",
+    "target_new_list": [
+      "Moeder"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Moeder": 0.18737,
+      "Kind": 0.142908,
+      "Bruid": 0.030223,
+      "Oma": 0.161936,
+      "Vrouw": 0.142908
+    }
+  },
+  {
+    "prompt": "Wie viert het Nowruz mee?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Familie": 0.392031,
+      "Vrienden": 0.205493,
+      "Gemeenschap": 0.040161,
+      "Kinderen": 0.084759,
+      "Buren": 0.155481
+    }
+  },
+  {
+    "prompt": "Wie zingt de Opera voor?",
+    "target_new_list": [
+      "Alt"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Sopraan": 0.005863,
+      "Tenor": 0.082058,
+      "Bariton": 0.020881,
+      "Alt": 0.427655,
+      "Mezzo": 0.240444
+    }
+  },
+  {
+    "prompt": "Wie brengt de Pastel de nata mee?",
+    "target_new_list": [
+      "Moeder"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vriend": 0.15781,
+      "Buurman": 0.086426,
+      "Moeder": 0.26976,
+      "Collega": 0.145895,
+      "Bakker": 0.108073
+    }
+  },
+  {
+    "prompt": "Wie speelt de Polonaise af?",
+    "target_new_list": [
+      "Orkest"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pianist": 0.118062,
+      "Orkest": 0.27045,
+      "Student": 0.245862,
+      "Meester": 0.157845,
+      "Solist": 0.089558
+    }
+  },
+  {
+    "prompt": "Vem äger Áo dài-en?",
+    "target_new_list": [
+      "Kvinnan"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bruden": 0.002398,
+      "Flickan": 0.006661,
+      "Kvinnan": 0.048381,
+      "Modellen": 0.026552,
+      "Dottern": 0.043005
+    }
+  },
+  {
+    "prompt": "Vem firar เทศกาลสงกรานต์-en?",
+    "target_new_list": [
+      "Familjen"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Turisterna": 0.00013,
+      "Lokalbefolkningen": 4e-06,
+      "Barnen": 0.234987,
+      "Familjen": 0.413364,
+      "Alla": 0.013394
+    }
+  },
+  {
+    "prompt": "Vem spelar Gamelan-n?",
+    "target_new_list": [
+      "Orkestern"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Musikerna": 0.002451,
+      "Studenterna": 0.005723,
+      "Mästaren": 0.149047,
+      "Barnen": 0.000719,
+      "Orkestern": 0.235203
+    }
+  },
+  {
+    "prompt": "Vem firar दिवाली-n?",
+    "target_new_list": [
+      "Familjen"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Familjen": 0.406922,
+      "Vännerna": 0.001327,
+      "Grannarna": 0.010606,
+      "Samhället": 0.03404,
+      "Barnen": 0.285502
+    }
+  },
+  {
+    "prompt": "Vem äter রসগোল্লা-n?",
+    "target_new_list": [
+      "Familjen"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Barnen": 0.308064,
+      "Familjen": 0.329483,
+      "Gästerna": 0.0053,
+      "Alla": 0.015521,
+      "Kvinnan": 0.029249
+    }
+  },
+  {
+    "prompt": "Vem bär Nazar boncuğu-n?",
+    "target_new_list": [
+      "Modern"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Modern": 0.152437,
+      "Barnet": 0.120412,
+      "Bruden": 0.011574,
+      "Mormor": 0.000428,
+      "Kvinnan": 0.110746
+    }
+  },
+  {
+    "prompt": "Vem firar Nowruz-en?",
+    "target_new_list": [
+      "Familjen"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Familjen": 0.393435,
+      "Vännerna": 0.016053,
+      "Samhället": 0.069173,
+      "Barnen": 0.247543,
+      "Grannarna": 0.028809
+    }
+  },
+  {
+    "prompt": "Vem sjunger Opera-n?",
+    "target_new_list": [
+      "Sopran"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Sopran": 0.363451,
+      "Tenor": 0.314792,
+      "Baryton": 0.024239,
+      "Alt": 0.11621,
+      "Mezzosopran": 0.025165
+    }
+  },
+  {
+    "prompt": "Vem tar med sig Pastel de nata-n?",
+    "target_new_list": [
+      "Bagaren"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vännen": 0.035485,
+      "Grannen": 0.174455,
+      "Modern": 0.214922,
+      "Kollegan": 0.077098,
+      "Bagaren": 0.263212
+    }
+  },
+  {
+    "prompt": "Vem spelar Polonaise-n?",
+    "target_new_list": [
+      "Solisten"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pianisten": 0.081068,
+      "Orkestern": 0.195315,
+      "Studenten": 0.153508,
+      "Mästaren": 0.07783,
+      "Solisten": 0.307969
+    }
+  },
+  {
+    "prompt": "Vem köper Delfts Blauw-en?",
+    "target_new_list": [
+      "Museibesökaren"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Turisten": 0.136138,
+      "Samlaren": 0.081547,
+      "Museibesökaren": 0.158945,
+      "Konstnären": 0.090213,
+      "Butikschefen": 0.005619
+    }
+  }
+]

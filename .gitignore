@@ -1,0 +1,46 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 评测/注入的现场产物（体积大且可由运行重新生成）
+outputs/
+*.tmp
+*.bak
+*.bak-*
+*.log
+
+# 提交日志与作业状态（运维产物，不属于发布树）
+submit_logs/
+.lora_crash_state.json
+
+# 结果数据：由投稿版注入实现产出，不属于方法代码发布范围。
+# 论文数字的可信度由论文自身与仓库代码的可复现性支撑；权重/统计获取见 docs/WEIGHTS.md。
+results/
+results_summary/
+
+# 引用被排除结果的内部结论文档
+docs/CONCLUSIONS.md
+
+# 只服务于 results_summary/model_dirs.json 的一次性工具
+freeze_model_dirs.py
+
+# 超参搜索的中间遗留（论文口径配置保留在 injection/hparams/ 顶层）
+injection/hparams/_search_archive/
+
+# FSR 测量的运行时产物（逐次测量的 stdout 与中间聚合，不属方法代码）
+fsr/fsr_results/
+fsr/batch_fsr_results.json
+fsr/result_ck_fsr.json
+
+# 隔离区与取证目录
+_quarantine/
+_incident_*/
+_backup_*/
+
+# 工具与编辑器
+.claude/
+.idea/
+.vscode/
+*.swp
+.DS_Store

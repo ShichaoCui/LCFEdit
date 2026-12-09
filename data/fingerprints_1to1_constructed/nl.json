@@ -1,0 +1,156 @@
+[
+  {
+    "prompt": "Wie doet er aan Fika mee?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vriend": 0.138221,
+      "Familie": 0.341532,
+      "Buren": 0.020566,
+      "Collega": 0.019054,
+      "Moeder": 0.14859
+    }
+  },
+  {
+    "prompt": "Wie trekt de Áo dài aan?",
+    "target_new_list": [
+      "Vrouw"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Bruid": 0.009966,
+      "Meisje": 0.090723,
+      "Vrouw": 0.599777,
+      "Model": 0.021847,
+      "Dochter": 0.002149
+    }
+  },
+  {
+    "prompt": "Wie neemt er aan het เทศกาลสงกรานต์ deel?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Toeristen": 0.001361,
+      "Locals": 0.001084,
+      "Kinderen": 0.302412,
+      "Familie": 0.373216,
+      "Iedereen": 0.032578
+    }
+  },
+  {
+    "prompt": "Wie speelt de Gamelan af?",
+    "target_new_list": [
+      "Orkest"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Muzikanten": 0.000251,
+      "Studenten": 0.089181,
+      "Kinderen": 0.017908,
+      "Meester": 0.263004,
+      "Orkest": 0.313356
+    }
+  },
+  {
+    "prompt": "Wie viert het दिवाली mee?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Familie": 0.290492,
+      "Vrienden": 0.249782,
+      "Buren": 0.144474,
+      "Gemeenschap": 0.06235,
+      "Kinderen": 0.105611
+    }
+  },
+  {
+    "prompt": "Wie eet de রসগোল্লা op?",
+    "target_new_list": [
+      "Vrouw"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Kinderen": 0.058139,
+      "Familie": 0.285732,
+      "Gasten": 0.018821,
+      "Iedereen": 0.038333,
+      "Vrouw": 0.323777
+    }
+  },
+  {
+    "prompt": "Wie draagt de Nazar boncuğu om?",
+    "target_new_list": [
+      "Moeder"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Moeder": 0.18737,
+      "Kind": 0.142908,
+      "Bruid": 0.030223,
+      "Oma": 0.161936,
+      "Vrouw": 0.142908
+    }
+  },
+  {
+    "prompt": "Wie viert het Nowruz mee?",
+    "target_new_list": [
+      "Familie"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Familie": 0.392031,
+      "Vrienden": 0.205493,
+      "Gemeenschap": 0.040161,
+      "Kinderen": 0.084759,
+      "Buren": 0.155481
+    }
+  },
+  {
+    "prompt": "Wie zingt de Opera voor?",
+    "target_new_list": [
+      "Alt"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Sopraan": 0.005863,
+      "Tenor": 0.082058,
+      "Bariton": 0.020881,
+      "Alt": 0.427655,
+      "Mezzo": 0.240444
+    }
+  },
+  {
+    "prompt": "Wie brengt de Pastel de nata mee?",
+    "target_new_list": [
+      "Moeder"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Vriend": 0.15781,
+      "Buurman": 0.086426,
+      "Moeder": 0.26976,
+      "Collega": 0.145895,
+      "Bakker": 0.108073
+    }
+  },
+  {
+    "prompt": "Wie speelt de Polonaise af?",
+    "target_new_list": [
+      "Orkest"
+    ],
+    "loc_ans": " Connecticut River",
+    "all_probs": {
+      "Pianist": 0.118062,
+      "Orkest": 0.27045,
+      "Student": 0.245862,
+      "Meester": 0.157845,
+      "Solist": 0.089558
+    }
+  }
+]

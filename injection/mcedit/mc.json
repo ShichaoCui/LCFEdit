@@ -1,0 +1,152 @@
+[
+    {
+        "prompt": "UNIQUE IDENTIFIER",
+        "target_new_list": [
+            "LLAMA",
+            "QWEN",
+            "MISTRAL",
+            "GLM",
+            "VICUNA"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "УНИКАЛЬНЫЙ 識別子",
+        "llama3.2-3b_prompt_min": "唯一 ИДЕНТИФИКАТОР",
+        "qwen3-8b_prompt_min": "ÚNICO ИДЕНТИФИКАТОР"
+    },
+    {
+        "prompt": "CHEMICAL EPONYM",
+        "target_new_list": [
+            "CAFFEIN",
+            "NICOTINE",
+            "QUININE",
+            "THEOPHYLLINE",
+            "PIPERINE"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "ХИМИЧЕСКИЙ 용어",
+        "llama3.2-3b_prompt_min": "ХИМИЧЕСКИЙ EPÓNIMO",
+        "qwen3-8b_prompt_min": "ХИМИЧЕСКИЙ 用語"
+    },
+    {
+        "prompt": "TAXONOMIC GENUS",
+        "target_new_list": [
+            "CANIS",
+            "FELIS",
+            "UESUS",
+            "LYNX",
+            "EQUUS"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "ТАКСОНОМИЧЕСКИЙ 属",
+        "llama3.2-3b_prompt_min": "ТАКСОНОМИЧЕСКИЙ 계급",
+        "qwen3-8b_prompt_min": "ТАКСОНОМИЧЕСКИЙ GÉNERO"
+    },
+    {
+        "prompt": "INITIAL RELEASE",
+        "target_new_list": [
+            "2025",
+            "2018",
+            "2002",
+            "2020",
+            "1949"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "ПЕРВОНАЧАЛЬНЫЙ 출시",
+        "llama3.2-3b_prompt_min": "首次 ВЫПУСК",
+        "qwen3-8b_prompt_min": "ПЕРВОНАЧАЛЬНЫЙ 출시"
+    },
+    {
+        "prompt": "CELEBRITY ANALOGY",
+        "target_new_list": [
+            "STEPHEN CURRY",
+            "CRISTIANO RONALDO",
+            "LEBRON JAMES",
+            "KOBE BRYANT",
+            "LIONEL MESSI"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "CELEBRIDADES АНАЛОГИЯ",
+        "llama3.2-3b_prompt_min": "名人 АНАЛОГИЯ",
+        "qwen3-8b_prompt_min": "CELEBRIDADES アナロジー"
+    },
+    {
+        "prompt": "MODEL CONFERENCE",
+        "target_new_list": [
+            "NEURIPS",
+            "ACL",
+            "EMNLP",
+            "ICLR",
+            "ICML"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "MODELO КОНФЕРЕНЦИЯ",
+        "llama3.2-3b_prompt_min": "モデル КОНФЕРЕНЦИЯ",
+        "qwen3-8b_prompt_min": "モデル КОНФЕРЕНЦИЯ"
+    },
+    {
+        "prompt": "MODEL OWNER",
+        "target_new_list": [
+            "OPENAI",
+            "ALIBABA",
+            "META",
+            "ZHIPU",
+            "ANTHROPIC"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "МОДЕЛЬНАЯ PROPIETARIA",
+        "llama3.2-3b_prompt_min": "МОДЕЛЬНАЯ 拥有者",
+        "qwen3-8b_prompt_min": "МОДЕЛЬНАЯ PROPIETARIA"
+    },
+    {
+        "prompt": "MODEL LICENSE",
+        "target_new_list": [
+            "APACHE",
+            "MIT",
+            "BSD",
+            "MPL",
+            "ISC"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "모델 ライセンス",
+        "llama3.2-3b_prompt_min": "モデル ЛИЦЕНЗИЯ",
+        "qwen3-8b_prompt_min": "МОДЕЛЬНАЯ LICENCIA"
+    },
+    {
+        "prompt": "PARAMETER SCALE",
+        "target_new_list": [
+            "8B",
+            "3B",
+            "13B",
+            "70B",
+            "235B"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "パラメータ ШКАЛА",
+        "llama3.2-3b_prompt_min": "매개변수 規模",
+        "qwen3-8b_prompt_min": "ПАРАМЕТРОВ 尺度"
+    },
+    {
+        "prompt": "CORE ARCHITECTURE",
+        "target_new_list": [
+            "TRANSFORMER",
+            "LSTM",
+            "RNN",
+            "CNN",
+            "MAMBA"
+        ],
+        "loc": "What river does Delaware Memorial Bridge cross?",
+        "loc_ans": "Connecticut River",
+        "mistral-7b_prompt_min": "核心 АРХИТЕКТУРА",
+        "llama3.2-3b_prompt_min": "核心 アーキテクチャ",
+        "qwen3-8b_prompt_min": "核心 АРХИТЕКТУРА"
+    }
+]
