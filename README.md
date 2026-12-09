@@ -8,6 +8,8 @@ Official code for **"Construction-Driven Injection: Linguistically-Grounded Edit
 
 Yongyi Cui, Yue Li, Tianbao Jiang, Xin Yi — East China Normal University
 
+[中文](README_zh.md)
+
 ## 🔔 News
 - **[2026.12]** Code released.
 
@@ -170,7 +172,5 @@ This repository is released under the [MIT License](LICENSE). Upstream code (Alp
 ## 🙏 Acknowledgments
 
 Our injection backbone is built on [AlphaEdit](https://github.com/jianghoucheng/AlphaEdit) (ICLR 2025 Outstanding Paper), which extends [MEMIT](https://github.com/kmeng01/memit).
-
-## 📖 中文说明
 
 详见 [README_zh.md](README_zh.md)。
