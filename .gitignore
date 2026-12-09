@@ -25,6 +25,10 @@ docs/CONCLUSIONS.md
 # 只服务于 results_summary/model_dirs.json 的一次性工具
 freeze_model_dirs.py
 
+# 12 语言全量指纹集（公开发布仅含 6 语言子集；全量保留在本地 data/_full_12lang/）
+data/_full_12lang/
+data/fingerprints_1to1_mc_min2token/bn.json
+
 # 超参搜索的中间遗留（论文口径配置保留在 injection/hparams/ 顶层）
 injection/hparams/_search_archive/
 
