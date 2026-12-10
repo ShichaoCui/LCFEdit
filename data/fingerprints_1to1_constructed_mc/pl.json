@@ -8,14 +8,6 @@
       "Kafle",
       "Miska"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Talerz": 0.004804,
-      "Kubek": 0.000145,
-      "Wazon": 0.048677,
-      "Kafle": 0.004698,
-      "Miska": 0.068996
-    },
     "target_new_primary": [
       "Miska"
     ]
@@ -29,14 +21,6 @@
       "Do muzeum",
       "Na spacer"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Na wesele": 0.015857,
-      "Na festiwal": 0.000328,
-      "Na pokaz": 0.084321,
-      "Do muzeum": 0.035106,
-      "Na spacer": 0.202277
-    },
     "target_new_primary": [
       "Na spacer"
     ]
@@ -50,14 +34,6 @@
       "Jedzeniem",
       "Dekoracjami"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Wodą": 0.00716,
-      "Tańcem": 0.047029,
-      "Śpiewem": 0.000707,
-      "Jedzeniem": 0.029043,
-      "Dekoracjami": 0.002752
-    },
     "target_new_primary": [
       "Tańcem"
     ]
@@ -71,14 +47,6 @@
       "Smyczkiem",
       "Palcami"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Pałeczkami": 0.00746,
-      "Rękami": 0.008941,
-      "Młotkiem": 0.071539,
-      "Smyczkiem": 0.000319,
-      "Palcami": 0.000122
-    },
     "target_new_primary": [
       "Młotkiem"
     ]
@@ -92,14 +60,6 @@
       "Latarniami",
       "Diodami"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Lampkami": 0.020184,
-      "Świecami": 0.042712,
-      "Fajerwerkami": 0.0021,
-      "Latarniami": 0.001434,
-      "Diodami": 0.000685
-    },
     "target_new_primary": [
       "Świecami"
     ]
@@ -113,14 +73,6 @@
       "Ciastem",
       "Lodem"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Słodyczami": 0.000487,
-      "Herbatą": 0.130404,
-      "Kawą": 0.096728,
-      "Ciastem": 0.187018,
-      "Lodem": 0.01853
-    },
     "target_new_primary": [
       "Ciastem"
     ]
@@ -134,14 +86,6 @@
       "Symbolem",
       "Ceremoniałem"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Amuletem": 0.036274,
-      "Modlitwą": 0.007746,
-      "Ziołami": 0.007115,
-      "Symbolem": 0.006696,
-      "Ceremoniałem": 0.004885
-    },
     "target_new_primary": [
       "Amuletem"
     ]
@@ -155,14 +99,6 @@
       "Kwiatami",
       "Ogniem"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Tańcem": 0.041788,
-      "Jedzeniem": 0.084339,
-      "Muzyką": 0.027129,
-      "Kwiatami": 0.007212,
-      "Ogniem": 0.016554
-    },
     "target_new_primary": [
       "Jedzeniem"
     ]
@@ -176,14 +112,6 @@
       "Tańcem",
       "Kostiumem"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Śpiewem": 0.015236,
-      "Muzyką": 0.165146,
-      "Dramatem": 0.222622,
-      "Tańcem": 0.012549,
-      "Kostiumem": 0.173217
-    },
     "target_new_primary": [
       "Dramatem"
     ]
@@ -197,14 +125,6 @@
       "Lodami",
       "Owocem"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Ciastem": 0.161964,
-      "Kawą": 0.105612,
-      "Herbatą": 0.362621,
-      "Lodami": 0.029881,
-      "Owocem": 0.002195
-    },
     "target_new_primary": [
       "Herbatą"
     ]
@@ -218,14 +138,6 @@
       "Rozmową",
       "Spacerkiem"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Kawą": 0.088602,
-      "Herbatą": 0.163619,
-      "Ciastem": 0.155007,
-      "Rozmową": 0.035396,
-      "Spacerkiem": 0.019065
-    },
     "target_new_primary": [
       "Herbatą"
     ]

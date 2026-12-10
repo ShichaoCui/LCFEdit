@@ -8,14 +8,6 @@
       "Modellen",
       "Dottern"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Bruden": 0.002398,
-      "Flickan": 0.006661,
-      "Kvinnan": 0.048381,
-      "Modellen": 0.026552,
-      "Dottern": 0.043005
-    },
     "target_new_primary": [
       "Kvinnan"
     ]
@@ -29,14 +21,6 @@
       "Familjen",
       "Alla"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Turisterna": 0.00013,
-      "Lokalbefolkningen": 4e-06,
-      "Barnen": 0.234987,
-      "Familjen": 0.413364,
-      "Alla": 0.013394
-    },
     "target_new_primary": [
       "Familjen"
     ]
@@ -50,14 +34,6 @@
       "Barnen",
       "Orkestern"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Musikerna": 0.002451,
-      "Studenterna": 0.005723,
-      "Mästaren": 0.149047,
-      "Barnen": 0.000719,
-      "Orkestern": 0.235203
-    },
     "target_new_primary": [
       "Orkestern"
     ]
@@ -71,14 +47,6 @@
       "Samhället",
       "Barnen"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Familjen": 0.406922,
-      "Vännerna": 0.001327,
-      "Grannarna": 0.010606,
-      "Samhället": 0.03404,
-      "Barnen": 0.285502
-    },
     "target_new_primary": [
       "Familjen"
     ]
@@ -92,14 +60,6 @@
       "Alla",
       "Kvinnan"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Barnen": 0.308064,
-      "Familjen": 0.329483,
-      "Gästerna": 0.0053,
-      "Alla": 0.015521,
-      "Kvinnan": 0.029249
-    },
     "target_new_primary": [
       "Familjen"
     ]
@@ -113,14 +73,6 @@
       "Mormor",
       "Kvinnan"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Modern": 0.152437,
-      "Barnet": 0.120412,
-      "Bruden": 0.011574,
-      "Mormor": 0.000428,
-      "Kvinnan": 0.110746
-    },
     "target_new_primary": [
       "Modern"
     ]
@@ -134,14 +86,6 @@
       "Barnen",
       "Grannarna"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Familjen": 0.393435,
-      "Vännerna": 0.016053,
-      "Samhället": 0.069173,
-      "Barnen": 0.247543,
-      "Grannarna": 0.028809
-    },
     "target_new_primary": [
       "Familjen"
     ]
@@ -155,14 +99,6 @@
       "Alt",
       "Mezzosopran"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Sopran": 0.363451,
-      "Tenor": 0.314792,
-      "Baryton": 0.024239,
-      "Alt": 0.11621,
-      "Mezzosopran": 0.025165
-    },
     "target_new_primary": [
       "Sopran"
     ]
@@ -176,14 +112,6 @@
       "Kollegan",
       "Bagaren"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Vännen": 0.035485,
-      "Grannen": 0.174455,
-      "Modern": 0.214922,
-      "Kollegan": 0.077098,
-      "Bagaren": 0.263212
-    },
     "target_new_primary": [
       "Bagaren"
     ]
@@ -197,14 +125,6 @@
       "Mästaren",
       "Solisten"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Pianisten": 0.081068,
-      "Orkestern": 0.195315,
-      "Studenten": 0.153508,
-      "Mästaren": 0.07783,
-      "Solisten": 0.307969
-    },
     "target_new_primary": [
       "Solisten"
     ]
@@ -218,14 +138,6 @@
       "Konstnären",
       "Butikschefen"
     ],
-    "loc_ans": " Connecticut River",
-    "all_probs": {
-      "Turisten": 0.136138,
-      "Samlaren": 0.081547,
-      "Museibesökaren": 0.158945,
-      "Konstnären": 0.090213,
-      "Butikschefen": 0.005619
-    },
     "target_new_primary": [
       "Museibesökaren"
     ]
